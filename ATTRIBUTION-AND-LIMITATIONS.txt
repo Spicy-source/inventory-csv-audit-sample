@@ -1,0 +1,22 @@
+FreshRetailNet-50K attribution and limitations
+
+Dataset: FreshRetailNet-50K
+Data developer: Dingdong-Inc
+Dataset revision: 08c1fab7f9257bc73679d415d65d644165d351d4
+Source: https://huggingface.co/datasets/Dingdong-Inc/FreshRetailNet-50K
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+License text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+The historical demonstration covers forecast dates 2024-06-26 through
+2024-07-02. The source README defines stock_hour6_22_cnt as the number of
+out-of-stock hours between 06:00 and 22:00, so a positive value correctly
+triggers the historical stockout-review flag.
+
+The complete evaluation Parquet file was byte-hashed. The builder selected and
+decoded only city_id, store_id, product_id, and dt from that file. Evaluation
+label columns were not selected, decoded, or used to build the planning CSV.
+
+The retained SSA evidence is ANCHOR_PASS_PROTOCOL_NOT_EXACT. This sample is not
+a current forecast, production output, reorder instruction, customer result,
+causal stockout-recovery result, value or savings estimate, or revenue evidence.
+Its two flags are transparent historical review aids only.
